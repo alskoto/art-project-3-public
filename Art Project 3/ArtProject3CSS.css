@@ -1,0 +1,128 @@
+/* Hello professor! This is the CSS. You probably won't see this, but if you do, I hope this finds you in a timely and satisfactory manner! */
+
+@font-face {
+    font-family: 'Ithaca';
+    src: url(fonts/Ithaca-LVB75.ttf);
+}
+
+@font-face {
+    font-family: 'Denisa';
+    src: url(fonts/CsDenisaHalfpixelTopDemo-OGvO8.otf)
+}
+
+html {
+
+    height: 100%;
+
+}
+
+body {
+
+    margin: 0px;
+    
+    background-image: linear-gradient(to top, #ac800f, #ffe2a1);
+    background-size: cover;
+    
+    font-family: 'Ithaca', Courier, monospace;
+    text-align: center;
+
+}
+
+body.ending {
+
+    background-image: linear-gradient(to top, black, #ac800f);
+
+    color: white;
+
+}
+
+body.part2 {
+
+    background-image: linear-gradient(to top, #7aac0f, #e1ffa1)
+
+}
+
+body.part3 {
+
+    background-image: linear-gradient(to right, #0f6aac, #a1fff1)
+
+}
+
+a {
+
+    color: white;
+    text-decoration: none;
+    transition: text-shadow .5s;
+
+}
+
+p {
+
+    font-size: 200%;
+    padding-bottom: 2%;
+    padding-left: 2%;
+    padding-right: 2%;
+
+}
+
+a:hover {
+
+    text-shadow: 2px 2px black;
+
+}
+
+p:first-child {
+
+    padding-top: 5%;
+
+}
+
+#gameTitle {
+
+    font-family: 'Denisa', 'ErrorState', monospace;
+    margin-top: 20%;
+    font-size: 500%;
+
+}
+
+#part2EndChoice {
+
+    font-size: 200%;
+    padding-top: 10%;
+
+}
+
+b.Character1 {
+
+    color: darkgreen;
+
+}
+
+b.Character2 {
+
+    color: darkblue;
+
+}
+
+div.choices {
+
+    list-style: none;
+    display: flex;
+    justify-content: center;
+
+
+    & div {
+
+        font-size: 200%;
+        padding: 2% 2%;
+        flex-direction: row;
+        align-self: center;
+        flex-wrap: wrap;
+
+    }
+
+}
+
+@view-transition {
+  navigation: auto;
+}
